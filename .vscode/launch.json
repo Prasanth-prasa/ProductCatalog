@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ThymeleafAssignmentApplication<ThymeleafAssignment>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "edu.guvi.ThymeleafAssignment.ThymeleafAssignmentApplication",
+            "projectName": "ThymeleafAssignment",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
